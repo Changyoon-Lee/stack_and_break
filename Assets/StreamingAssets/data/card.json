@@ -1,0 +1,509 @@
+{
+    "meta": {
+      "store_efficiency_default": 0.75,
+      "max_store_slots_default": 2
+    },
+  
+    "cards": [
+  
+
+      {
+        "card_id": "atk_up_10",
+        "name": "공격력 강화",
+        "category": "generic",
+        "tags": ["attack"],
+        "effects": { "attack_multiplier": 0.10 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 1.0 }
+      },
+      {
+        "card_id": "atkspd_up_10",
+        "name": "공속 강화",
+        "category": "generic",
+        "tags": ["attack_speed"],
+        "effects": { "attack_speed_multiplier": 0.10 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 1.0 }
+      },
+      {
+        "card_id": "crit_up_8",
+        "name": "정밀 강화",
+        "category": "generic",
+        "tags": ["crit"],
+        "effects": { "crit_chance": 8 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 0.9 }
+      },
+      {
+        "card_id": "boss_dmg_15",
+        "name": "보스 파괴자",
+        "category": "generic",
+        "tags": ["boss"],
+        "effects": { "boss_damage_multiplier": 0.15 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 0.8 }
+      },
+      {
+        "card_id": "shield_dmg_20",
+        "name": "실드 분쇄",
+        "category": "generic",
+        "tags": ["shield"],
+        "effects": { "shield_damage_multiplier": 0.20 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 0.8 }
+      },
+      {
+        "card_id": "final_dmg_6",
+        "name": "최종 증폭",
+        "category": "generic",
+        "tags": ["final"],
+        "effects": { "final_damage_multiplier": 0.06 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 0.6 }
+      },
+      {
+        "card_id": "hp_up_survival",
+        "name": "생존 본능",
+        "category": "generic",
+        "tags": ["survival"],
+        "effects": { "max_hp_multiplier": 0.20 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 0.7 }
+      },
+      {
+        "card_id": "store_efficiency_up",
+        "name": "축적 강화",
+        "category": "generic",
+        "tags": ["store"],
+        "effects": { "store_efficiency_bonus": 0.10 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 0.6 }
+      },
+  
+
+      {
+        "card_id": "poison_stack_2",
+        "name": "독 농축",
+        "category": "option_boost",
+        "tags": ["poison"],
+        "effects": { "poison_dot_add": 2 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": { "weapon_option_required": ["poison_dot"] },
+        "spawn_weight": { "base": 1.0 }
+      },
+      {
+        "card_id": "poison_dmg_25",
+        "name": "맹독 증폭",
+        "category": "option_boost",
+        "tags": ["poison"],
+        "effects": { "poison_damage_multiplier": 0.25 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["poison_dot"] },
+        "spawn_weight": { "base": 0.8 }
+      },
+      {
+        "card_id": "fire_stack_2",
+        "name": "화염 증폭",
+        "category": "option_boost",
+        "tags": ["fire"],
+        "effects": { "fire_dot_add": 2 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": { "weapon_option_required": ["fire_dot"] },
+        "spawn_weight": { "base": 1.0 }
+      },
+      {
+        "card_id": "fire_dmg_30",
+        "name": "연소 강화",
+        "category": "option_boost",
+        "tags": ["fire"],
+        "effects": { "fire_damage_multiplier": 0.30 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["fire_dot"] },
+        "spawn_weight": { "base": 0.8 }
+      },
+      {
+        "card_id": "crit_dmg_40",
+        "name": "치명 증폭",
+        "category": "option_boost",
+        "tags": ["crit"],
+        "effects": { "crit_damage_multiplier": 0.40 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["crit_chance"] },
+        "spawn_weight": { "base": 0.9 }
+      },
+      {
+        "card_id": "charge_dmg_40",
+        "name": "차지 강화",
+        "category": "option_boost",
+        "tags": ["charge"],
+        "effects": { "charge_damage_multiplier": 0.40 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_type_required": ["blunt"] },
+        "spawn_weight": { "base": 0.9 }
+      },
+      {
+        "card_id": "vulnerability_5",
+        "name": "취약 노출",
+        "category": "option_boost",
+        "tags": ["debuff"],
+        "effects": { "enemy_vulnerability_add": 5 },
+        "apply_mode": ["immediate", "store"],
+        "store_efficiency": 0.75,
+        "spawn_condition": { "weapon_option_required": ["enemy_vulnerability"] },
+        "spawn_weight": { "base": 0.8 }
+      },
+      {
+        "card_id": "ally_as_boost",
+        "name": "전투 가속",
+        "category": "option_boost",
+        "tags": ["buff"],
+        "effects": { "ally_attack_speed_buff_multiplier": 0.25 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["ally_attack_speed_buff"] },
+        "spawn_weight": { "base": 0.7 }
+      },
+      {
+        "card_id": "poison_explosion",
+        "name": "독 폭발",
+        "category": "option_boost",
+        "tags": ["poison"],
+        "effects": { "poison_explode_on_max": true },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["poison_dot"] },
+        "spawn_weight": { "base": 0.5 }
+      },
+      {
+        "card_id": "fire_shield_break",
+        "name": "연소 붕괴",
+        "category": "option_boost",
+        "tags": ["fire", "shield"],
+        "effects": { "fire_ignore_shield_percent": 0.30 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["fire_dot"] },
+        "spawn_weight": { "base": 0.5 }
+      },
+  
+
+      {
+        "card_id": "role_poison_master",
+        "name": "독 전문가",
+        "category": "role_lock",
+        "tags": ["poison", "role"],
+        "effects": { "poison_damage_multiplier": 0.50 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["poison_dot"] },
+        "spawn_weight": { "base": 0.4 }
+      },
+      {
+        "card_id": "role_fire_breaker",
+        "name": "실드 파괴자",
+        "category": "role_lock",
+        "tags": ["fire", "role"],
+        "effects": { "fire_shield_damage_multiplier": 0.60 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["fire_dot"] },
+        "spawn_weight": { "base": 0.4 }
+      },
+      {
+        "card_id": "role_support_core",
+        "name": "지원 핵심",
+        "category": "role_lock",
+        "tags": ["support", "role"],
+        "effects": { "ally_buff_duration_multiplier": 0.50 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["ally_attack_speed_buff"] },
+        "spawn_weight": { "base": 0.4 }
+      },
+      {
+        "card_id": "role_burst_core",
+        "name": "폭딜 담당",
+        "category": "role_lock",
+        "tags": ["burst", "role"],
+        "effects": { "burst_damage_multiplier": 0.50 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_type_required": ["blunt"] },
+        "spawn_weight": { "base": 0.4 }
+      },
+      {
+        "card_id": "role_crit_core",
+        "name": "정밀 사수",
+        "category": "role_lock",
+        "tags": ["crit", "role"],
+        "effects": { "crit_chance": 10, "crit_damage_multiplier": 0.30 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": { "weapon_option_required": ["crit_chance"] },
+        "spawn_weight": { "base": 0.4 }
+      },
+      {
+        "card_id": "role_boss_killer",
+        "name": "보스 처리반",
+        "category": "role_lock",
+        "tags": ["boss", "role"],
+        "effects": { "boss_damage_multiplier": 0.30 },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_condition": {},
+        "spawn_weight": { "base": 0.4 }
+      },
+  
+
+      {
+        "card_id": "glass_cannon",
+        "name": "유리 대포",
+        "category": "risk_reward",
+        "tags": ["risk"],
+        "effects": {
+          "attack_multiplier": 0.50,
+          "damage_taken_multiplier": 0.25
+        },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_weight": { "base": 0.3 }
+      },
+      {
+        "card_id": "berserker",
+        "name": "광전사",
+        "category": "risk_reward",
+        "tags": ["risk"],
+        "effects": {
+          "attack_speed_multiplier": 0.40,
+          "hp_drain_per_second": 0.02
+        },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_weight": { "base": 0.3 }
+      },
+      {
+        "card_id": "all_in_now",
+        "name": "올인",
+        "category": "risk_reward",
+        "tags": ["risk"],
+        "effects": {
+          "immediate_effect_bonus": 0.25,
+          "store_disabled": true
+        },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_weight": { "base": 0.2 }
+      },
+      {
+        "card_id": "future_investor",
+        "name": "미래 투자",
+        "category": "risk_reward",
+        "tags": ["risk"],
+        "effects": {
+          "store_efficiency_override": 1.0,
+          "immediate_disabled": true
+        },
+        "apply_mode": ["store"],
+        "store_efficiency": 1.0,
+        "spawn_weight": { "base": 0.2 }
+      },
+
+  
+      {
+        "card_id": "team_chain_attack",
+        "name": "연계 공격",
+        "category": "team",
+        "tags": ["team"],
+        "effects": {
+          "on_hit_team_attack_buff": 0.03
+        },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_weight": { "base": 0.5 }
+      },
+      {
+        "card_id": "team_final_push",
+        "name": "총공세",
+        "category": "team",
+        "tags": ["team"],
+        "effects": {
+          "boss_start_team_attack_speed": 0.20
+        },
+        "apply_mode": ["immediate"],
+        "store_efficiency": 0,
+        "spawn_weight": { "base": 0.5 }
+      },
+      {
+      "card_id": "enhance_attack",
+      "name": "공격력 단련",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["attack"],
+      "effects": { "attack_multiplier": 0.08 },
+      "stackable": true,
+      "max_stack": 20,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {},
+      "spawn_weight": { "base": 1.8 }
+    },
+    {
+      "card_id": "enhance_attack_speed",
+      "name": "연속 타격",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["attack_speed"],
+      "effects": { "attack_speed_multiplier": 0.08 },
+      "stackable": true,
+      "max_stack": 15,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {},
+      "spawn_weight": { "base": 1.6 }
+    },
+    {
+      "card_id": "enhance_crit_chance",
+      "name": "치명 숙련",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["crit"],
+      "effects": { "crit_chance": 4 },
+      "stackable": true,
+      "max_stack": 10,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {},
+      "spawn_weight": { "base": 1.6 }
+    },
+    {
+      "card_id": "enhance_crit_damage",
+      "name": "치명 심화",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["crit"],
+      "effects": { "crit_damage_multiplier": 0.15 },
+      "stackable": true,
+      "max_stack": 10,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {},
+      "spawn_weight": { "base": 1.4 }
+    },
+    {
+      "card_id": "enhance_poison_stack",
+      "name": "독 강화",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["poison"],
+      "effects": { "poison_dot_add": 1 },
+      "stackable": true,
+      "max_stack": 15,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {
+        "weapon_option_required": ["poison_dot"]
+      },
+      "spawn_weight": { "base": 1.8 }
+    },
+    {
+      "card_id": "enhance_poison_damage",
+      "name": "맹독 강화",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["poison"],
+      "effects": { "poison_damage_multiplier": 0.12 },
+      "stackable": true,
+      "max_stack": 15,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {
+        "weapon_option_required": ["poison_dot"]
+      },
+      "spawn_weight": { "base": 1.5 }
+    },
+    {
+      "card_id": "enhance_fire_stack",
+      "name": "화염 강화",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["fire"],
+      "effects": { "fire_dot_add": 1 },
+      "stackable": true,
+      "max_stack": 15,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {
+        "weapon_option_required": ["fire_dot"]
+      },
+      "spawn_weight": { "base": 1.8 }
+    },
+    {
+      "card_id": "enhance_fire_damage",
+      "name": "연소 강화",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["fire"],
+      "effects": { "fire_damage_multiplier": 0.12 },
+      "stackable": true,
+      "max_stack": 15,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {
+        "weapon_option_required": ["fire_dot"]
+      },
+      "spawn_weight": { "base": 1.5 }
+    },
+    {
+      "card_id": "enhance_boss_damage",
+      "name": "보스 숙련",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["boss"],
+      "effects": { "boss_damage_multiplier": 0.06 },
+      "stackable": true,
+      "max_stack": 15,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {},
+      "spawn_weight": { "base": 1.3 }
+    },
+    {
+      "card_id": "enhance_final_damage",
+      "name": "전투 숙련",
+      "tier": "enhance",
+      "category": "enhance",
+      "tags": ["final"],
+      "effects": { "final_damage_multiplier": 0.04 },
+      "stackable": true,
+      "max_stack": 10,
+      "apply_mode": ["immediate", "store"],
+      "store_efficiency": 0.85,
+      "spawn_condition": {},
+      "spawn_weight": { "base": 1.2 }
+    }
+  
+    ]
+  }
+  

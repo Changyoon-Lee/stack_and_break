@@ -1,0 +1,155 @@
+{
+    "bosses": [
+      {
+        "id": "boss_01_watcher",
+        "name": "감시자 프로토타입",
+        "theme": "dps_check",
+        "total_time_limit": 60,
+        "phases": [
+          {
+            "phase": 1,
+            "time_limit": 60,
+            "stats": {
+              "hp": 18000,
+              "shield": 4000,
+              "armor": 10,
+              "regen_hp_per_s": 20,
+              "regen_shield_per_s": 40,
+              "shield_regen_delay": 3
+            },
+            "mechanics": {
+              "hp_damage_blocked": false
+            }
+          }
+        ],
+        "fail_message": "딜이 부족했습니다. 기본 DPS를 강화해보세요."
+      },
+  
+      {
+        "id": "boss_02_shield_golem",
+        "name": "실드 코어 골렘",
+        "theme": "fire_shield_puzzle",
+        "total_time_limit": 60,
+        "phases": [
+          {
+            "phase": 1,
+            "time_limit": 35,
+            "stats": {
+              "hp": 0,
+              "shield": 20000,
+              "armor": 0,
+              "regen_shield_per_s": 300,
+              "shield_regen_delay": 1
+            },
+            "mechanics": {
+              "hp_damage_blocked": true,
+              "recommended": ["fire"]
+            }
+          },
+          {
+            "phase": 2,
+            "time_limit": 25,
+            "stats": {
+              "hp": 22000,
+              "shield": 0,
+              "armor": 20,
+              "regen_hp_per_s": 20
+            },
+            "mechanics": {
+              "vulnerability_bonus": 0.4
+            }
+          }
+        ],
+        "fail_message": "실드를 너무 늦게 깼습니다 (🔥 화염 부족)"
+      },
+  
+      {
+        "id": "boss_03_decay_lord",
+        "name": "부패 군주",
+        "theme": "poison_regen_puzzle",
+        "total_time_limit": 60,
+        "phases": [
+          {
+            "phase": 1,
+            "time_limit": 30,
+            "stats": {
+              "hp": 20000,
+              "shield": 2000,
+              "armor": 15,
+              "regen_hp_per_s": 300
+            },
+            "mechanics": {
+              "recommended": ["poison"]
+            }
+          },
+          {
+            "phase": 2,
+            "time_limit": 30,
+            "stats": {
+              "hp": 20000,
+              "shield": 0,
+              "armor": 20,
+              "regen_hp_per_s": 500
+            },
+            "mechanics": {
+              "regen_overload": true,
+              "recommended": ["poison"]
+            }
+          }
+        ],
+        "fail_message": "체력 재생을 억제하지 못했습니다 (☠️ 독 부족)"
+      },
+  
+      {
+        "id": "boss_04_executor",
+        "name": "종말의 집행관",
+        "theme": "final_exam",
+        "total_time_limit": 60,
+        "phases": [
+          {
+            "phase": 1,
+            "time_limit": 20,
+            "stats": {
+              "hp": 0,
+              "shield": 18000,
+              "armor": 0,
+              "regen_shield_per_s": 250
+            },
+            "mechanics": {
+              "hp_damage_blocked": true,
+              "recommended": ["fire"]
+            }
+          },
+          {
+            "phase": 2,
+            "time_limit": 20,
+            "stats": {
+              "hp": 25000,
+              "shield": 0,
+              "armor": 30,
+              "regen_hp_per_s": 400
+            },
+            "mechanics": {
+              "recommended": ["poison", "support"]
+            }
+          },
+          {
+            "phase": 3,
+            "time_limit": 20,
+            "stats": {
+              "hp": 20000,
+              "shield": 0,
+              "armor": 0,
+              "regen_hp_per_s": 0
+            },
+            "mechanics": {
+              "vulnerability_bonus": 0.5,
+              "recommended": ["burst"]
+            }
+          }
+        ],
+        "fail_message": "결정적인 순간에 화력이 부족했습니다 (💥 폭딜 부족)"
+      }
+    ]
+  }
+  

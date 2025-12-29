@@ -1,0 +1,57 @@
+{
+    "pet_grades": ["일반", "고급", "희귀", "영웅", "전설"],
+    "pets": [
+      {
+        "pet_id": "pet_auto_attacker",
+        "name": "자동 공격 펫",
+        "grade": "일반",
+        "base_attack": 50,
+        "attack_speed": 1.0,
+        "attack_range": 200,
+        "description": "가장 가까운 상자를 자동으로 공격합니다"
+      },
+      {
+        "pet_id": "pet_fast_attacker",
+        "name": "고속 공격 펫",
+        "grade": "고급",
+        "base_attack": 60,
+        "attack_speed": 1.5,
+        "attack_range": 200,
+        "description": "빠른 공격 속도로 상자를 공격합니다"
+      },
+      {
+        "pet_id": "pet_heavy_attacker",
+        "name": "중형 공격 펫",
+        "grade": "희귀",
+        "base_attack": 100,
+        "attack_speed": 0.8,
+        "attack_range": 250,
+        "description": "강력한 공격력으로 상자를 공격합니다"
+      },
+      {
+        "pet_id": "pet_dual_attacker",
+        "name": "이중 공격 펫",
+        "grade": "영웅",
+        "base_attack": 80,
+        "attack_speed": 1.2,
+        "attack_range": 300,
+        "description": "두 개의 상자를 동시에 공격할 수 있습니다"
+      },
+      {
+        "pet_id": "pet_ultimate_attacker",
+        "name": "궁극 공격 펫",
+        "grade": "전설",
+        "base_attack": 150,
+        "attack_speed": 1.5,
+        "attack_range": 350,
+        "description": "최고의 공격력과 속도로 상자를 공격합니다"
+      }
+    ],
+    "level_multipliers": {
+      "attack_per_level": 1.1,
+      "attack_speed_per_level": 1.05,
+      "max_level": 20
+    }
+  }
+  
+  
